@@ -116,7 +116,7 @@ class ViewRating
         for (const episode1Key of episodes1Keys) {
             const episodeId = data[data[episode1Key].id];
             if (episodesData.hasOwnProperty(episodeId)) {
-                episodesData[episodeId].date = data[data[episode1Key].airDateUTC].substring(0, 10);
+                episodesData[episodeId].date = data[data[episode1Key].airDate].substring(0, 10);
             }
         }
 
