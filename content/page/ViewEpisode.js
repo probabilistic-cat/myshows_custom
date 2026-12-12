@@ -43,7 +43,7 @@ class ViewEpisode
             ratingInfo.css({
                 'width': '100%',
                 'display': 'grid',
-                'grid-template-rows': '38px 30px',
+                'grid-template-rows': '30px 30px',
                 'grid-template-columns': '1fr',
                 'gap': '0',
             });
@@ -69,6 +69,12 @@ class ViewEpisode
                 'margin-top': '10px',
                 'border-bottom': '0',
             });
+        }
+    }
+
+    static hideReport() {
+        if (this.#isViewEpisodePage()) {
+            $('.ContentEditEntry').hide();
         }
     }
 

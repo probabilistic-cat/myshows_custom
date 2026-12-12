@@ -35,7 +35,10 @@ class OptionHandler
             ViewShow.compactPosterAndInfo();
             ViewRating.compactPosterAndInfo();
         });
-        await this.#enableIfOn('view_report_hide', () => ViewShow.hideReport());
+        await this.#enableIfOn('view_report_hide', () => {
+            ViewEpisode.hideReport();
+            ViewShow.hideReport();
+        });
         await this.#enableIfOn('view_watch_also_hide', () => ViewShow.hideWatchAlso());
         await this.#enableIfOn('view_emoji_hide', () => {
             ViewShow.hideEmoji();

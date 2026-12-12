@@ -68,7 +68,7 @@ class ViewShow
             ratingInfo.css({
                 'width': '100%',
                 'display': 'grid',
-                'grid-template-rows': '38px 1fr',
+                'grid-template-rows': '29px 1fr',
                 'grid-template-columns': infoWidth + 'px',
                 'gap': '0',
             });
@@ -92,7 +92,7 @@ class ViewShow
 
             ViewCommon.infoTable();
             setTimeout(() => {
-                const infoTableDetached = $('#description .InfoTable').detach();
+                const infoTableDetached = $('.InfoTable').detach();
                 detailsInfo.append(infoTableDetached);
                 detailsInfo.find('.InfoTable').css({
                     'margin-top': '10px',
@@ -105,8 +105,7 @@ class ViewShow
 
     static hideReport() {
         if (this.#isViewShowPage()) {
-            $('.ShowDetails-report').hide();
-            $('.ShowTabs__report').hide();
+            $('.ContentEditEntry').hide();
         }
     }
 
